@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+# documentos e saídas podem ser confidenciais
+*.docx
+*.pdf
+exemplo/
+saida/
+dados.json
+decisoes.json
+relatorio.*
