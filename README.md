@@ -31,3 +31,14 @@ cp -r template-reverso ~/.claude/skills/
 ```
 
 Os limites conhecidos estão no fim do [SKILL.md](template-reverso/SKILL.md).
+
+
+## agentes-confiaveis
+
+Ajuda a projetar, revisar e depurar agentes de IA em três camadas: harness (o que o agente pode fazer), loop (o que muda entre tentativas) e grafo (o que depende do quê). Traz um roteiro para cada modo e o `fluxo.py`, um código de partida em Python, sem dependências, com estado em disco, versões, limite de tentativas e ação externa sem repetição.
+
+```bash
+cp -r agentes-confiaveis ~/.claude/skills/
+```
+
+Testes: `pytest agentes-confiaveis/tests`. Baseada nas ideias de [Harness, Loops and Graphs](https://x.com/thedelost/status/2130631025994629299), de delost, com texto e código próprios.
