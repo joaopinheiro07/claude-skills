@@ -42,3 +42,13 @@ cp -r agentes-confiaveis ~/.claude/skills/
 ```
 
 Testes: `pytest agentes-confiaveis/tests`. Baseada nas ideias de [Harness, Loops and Graphs](https://x.com/thedelost/status/2130631025994629299), de delost, com texto e código próprios.
+
+## validador-campos-opensearch
+
+Evita criar campos repetidos ou demais no OpenSearch. Um hook para Claude Code e Copilot confere, no fim de cada turno do agente, os nomes novos contra um catálogo (CSV, JSON ou `_mapping`) e o limite de campos do índice. O mesmo script consulta nomes e roda no CI. Usa só Python e git.
+
+```bash
+cp -r validador-campos-opensearch ~/.claude/skills/
+```
+
+Depois peça ao agente para instalar o validador no projeto, ou siga o [LEIA-ME.md](validador-campos-opensearch/LEIA-ME.md). Testes: `pytest validador-campos-opensearch/tests`.

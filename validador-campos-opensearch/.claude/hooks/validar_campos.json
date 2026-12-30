@@ -1,0 +1,10 @@
+{
+  "catalogo": "opensearch/campos.csv",
+  "indice": "*",
+  "limite": 1000,
+  "alerta_percentual": 90,
+  "custo_campo_novo": 2,
+  "mappings": ["opensearch/**/*.json"],
+  "codigo": [],
+  "sinonimos": [["customer", "client", "cliente"]]
+}
