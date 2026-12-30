@@ -1,0 +1,6 @@
+campo,tipo
+cliente_id,keyword
+pedido.valor,double
+pedido.criado_em,date
+status,keyword
+metadados,flat_object
